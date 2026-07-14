@@ -32,15 +32,15 @@ Strategic product designer specialising in high-stakes insurtech and enterprise 
 
 ## Professional Experience
 
-### Guidewire — Product Design Consultant (Professional Services)
+### Guidewire, Product Design Consultant (Professional Services)
 
 Dublin, Ireland
 
-**Senior Product Designer** · 2025 – Present
+**Senior Product Designer** · 2025 - Present
 
 - Product design lead for a Tier-1 global enterprise insurance and asset management corporation operating in over 70 countries. Stepped into a core leadership role for an environment of extreme complexity, normalising years of legacy practices to design a modern white-labelled B2B2C digital application for motor and home insurance, targeting 65% of new business premium generated online and a 12-week partner onboarding cycle.
 
-**Product Designer 2** · 2023 – 2025
+**Product Designer 2** · 2023 - 2025
 
 - Designed the payments process flow, a high-complexity logic journey, for a Tier-1 specialty insurance group and leading London Market commercial underwriter.
 - Stepped up as sole product design lead for a multi-brand professional indemnity insurance portal, owning the end-to-end submission flow and theming configuration for 25+ global broker brands across EMEA.
@@ -49,7 +49,7 @@ Dublin, Ireland
 - Interviewed 10+ product designer candidates as part of building design capability within the Professional Services group.
 - Mentored designers on design craft, stakeholder communication, and career development.
 
-**Product Designer** · 2022 – 2023
+**Product Designer** · 2022 - 2023
 
 - Served as the first product designer in the Global Service Centre consultants group.
 - Worked on two Early Access projects, providing critical feedback to the product design and design system teams to improve Guidewire's design system and experience templates.
@@ -57,27 +57,27 @@ Dublin, Ireland
 
 ## Awards
 
-- **Guidewire True Grit Digital Award, 2024** — Awarded for consistently demonstrating resilience, creativity, and a strong commitment during prolonged, challenging project conditions.
+- **Guidewire True Grit Digital Award, 2024.** Awarded for consistently demonstrating resilience, creativity, and a strong commitment during prolonged, challenging project conditions.
 
 ## Earlier Experience
 
-**Solo Cycling Expedition — Europe to Asia** · 2019 – 2020
+**Solo Cycling Expedition, Europe to Asia** · 2019 - 2020
 17 countries, 5,000km.
 
-**Image Production Editor — Irish Daily Mail & Evoke.ie** · 2016 – 2018
+**Image Production Editor, Irish Daily Mail & Evoke.ie** · 2016 - 2018
 
-**Picture Desk Staff — Sportsfile** · 2014 – 2016
+**Picture Desk Staff, Sportsfile** · 2014 - 2016
 
 ## Education
 
-### Master of Interaction Design (2.1) — National College of Art and Design
+### Master of Interaction Design (2.1), National College of Art and Design
 
-October 2020 – September 2021
+October 2020 - September 2021
 
 - **Partner project with Temple Street Children's Hospital:** My major project was completed in partnership with Temple Street Children's Hospital. The brief was to enhance the experience of sleep deprived patients and parents and reduce the costs associated with wasted EEG appointments due to anxiety, under-preparation and misinformation. I used extensive user research to design a new sleep deprivation guide and redesigned the department's primary touchpoints.
 - **Spark Innovation Award 2021 (Mater-NCAD Design Week):** Awarded for group project "In a Flap about Consent", which tackled the issue of obtaining truly informed consent from free flap surgery patients.
 - **Other project work:** Understanding and communicating Dublin City Council's Beta Innovation Model; electromechanical prototype to discourage mobile idle browsing.
 
-### Bachelor of Arts in Photography (First Class Honours) — Institute of Art, Design and Technology
+### Bachelor of Arts in Photography (First Class Honours), Institute of Art, Design and Technology
 
-September 2010 – June 2014
+September 2010 - June 2014
