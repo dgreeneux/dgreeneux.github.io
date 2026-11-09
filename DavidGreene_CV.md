@@ -39,6 +39,7 @@ Dublin, Ireland
 **Senior Product Designer** · Sep 2025 - Present
 
 - Design lead for a Tier-1 global insurer operating in 70+ countries: a white-label B2B2C quote-and-buy product for motor and home insurance. Took it from inception to go-live in six months (live July 2026) on a fixed-price, fixed-schedule delivery.
+- Designed the customer journey mobile-first. Created a custom quote-comparison table that switches layout at the mobile breakpoint, so customers can compare three cover tiers side by side on a phone screen.
 - Replaced years of inconsistent legacy practice with one reusable flow and component set, so new partner brands can launch on the same product.
 - Host the EMEA design clinic: structured critique for designers across the global Guidewire community.
 - Mentor designers on craft, stakeholder communication and career development, and interview product designer candidates (10+ to date).
