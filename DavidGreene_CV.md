@@ -15,19 +15,19 @@
 
 # David Greene
 
-Lead Product Designer
+Senior Product Designer
 
 Dublin, Ireland · [+353 85 768 8432](tel:+353857688432) · [davidgreenedesign@gmail.com](mailto:davidgreenedesign@gmail.com) · [linkedin.com/in/david-m-greene](https://www.linkedin.com/in/david-m-greene/) · Portfolio: [dgreeneux.github.io](https://dgreeneux.github.io)
 
 ## Professional Summary
 
-Strategic product designer specialising in high-stakes insurtech and enterprise SaaS ecosystems. Proven track record of untangling complex regulatory workflows for global insurers, turning legacy debt into intuitive, future-proof digital applications. Expert in systems thinking and design token architecture, with a demonstrated ability to bridge the gap between stakeholders, business architects, and engineering teams to protect project scope and drive business ROI.
+Senior product designer with four years designing complex, regulated B2B products in insurance and payments. Strongest in design systems: designed the token-based theming that lets 25+ broker brands run on one portal. Led design on a white-label motor and home product from inception to go-live in six months. Works closely with engineering, business architects and client stakeholders, and keeps scope under control.
 
 ## Skills
 
 - **Design:** Figma, FigJam, Design Tokens, Miro
-- **AI:** Figma Make, Claude Code, Google Notebook (NotebookLM), Gemini
-- **Development:** HTML, CSS, JavaScript, React
+- **AI:** Figma Make, Claude Code, NotebookLM, Gemini
+- **Prototyping:** working prototypes with AI coding tools (Claude Code); basic HTML, CSS and React
 - **Other:** Adobe CC, Google Analytics, Jira
 
 ## Professional Experience
@@ -36,18 +36,19 @@ Strategic product designer specialising in high-stakes insurtech and enterprise 
 
 Dublin, Ireland
 
-**Senior Product Designer** · 2025 - Present
+**Senior Product Designer** · Sep 2025 - Present
 
-- Product design lead for a Tier-1 global enterprise insurance and asset management corporation operating in over 70 countries. Stepped into a core leadership role for an environment of extreme complexity, normalising years of legacy practices to design a modern white-labelled B2B2C digital application for motor and home insurance, targeting 65% of new business premium generated online and a 12-week partner onboarding cycle.
+- Design lead for a Tier-1 global insurer operating in 70+ countries: a white-label B2B2C quote-and-buy product for motor and home insurance. Took it from inception to go-live in six months (live July 2026) on a fixed-price, fixed-schedule delivery.
+- Replaced years of inconsistent legacy practice with one reusable flow and component set, so new partner brands can launch on the same product.
+- Host the EMEA design clinic: structured critique for designers across the global Guidewire community.
+- Mentor designers on craft, stakeholder communication and career development, and interview product designer candidates (10+ to date).
 
 **Product Designer 2** · 2023 - 2025
 
 - Designed the payments process flow, a high-complexity logic journey, for a Tier-1 specialty insurance group and leading London Market commercial underwriter.
-- Stepped up as sole product design lead for a multi-brand professional indemnity insurance portal, owning the end-to-end submission flow and theming configuration for 25+ global broker brands across EMEA.
-- Graduated from the internal leadership programme and pioneered internal journey-mapping initiatives that documented and optimised the design-to-development hand-off process across global offices.
-- Hosted the EMEA design clinic, providing structured design critique and feedback to designers across the global Guidewire community.
-- Interviewed 10+ product designer candidates as part of building design capability within the Professional Services group.
-- Mentored designers on design craft, stakeholder communication, and career development.
+- Sole product design lead for a multi-brand professional indemnity portal: owned the end-to-end submission flow and designed the theming system for 25+ broker brands across EMEA. Limited theming to a defined set of design tokens so brands could not break the product. Technical go-live November 2025; 5 broker portals live by January 2026.
+- Led journey-mapping research into the design-to-development hand-off across global offices, and documented fixes to the process.
+- Graduated from the internal leadership programme.
 
 **Product Designer** · 2022 - 2023
 
@@ -61,8 +62,7 @@ Dublin, Ireland
 
 ## Earlier Experience
 
-**Solo Cycling Expedition, Europe to Asia** · 2019 - 2020
-17 countries, 5,000km.
+**Solo Cycling Expedition, Europe to Asia** · 2019 - 2020 · 17 countries, 5,000 km
 
 **Image Production Editor, Irish Daily Mail & Evoke.ie** · 2016 - 2018
 
@@ -74,7 +74,7 @@ Dublin, Ireland
 
 October 2020 - September 2021
 
-- **Partner project with Temple Street Children's Hospital:** My major project was completed in partnership with Temple Street Children's Hospital. The brief was to enhance the experience of sleep deprived patients and parents and reduce the costs associated with wasted EEG appointments due to anxiety, under-preparation and misinformation. I used extensive user research to design a new sleep deprivation guide and redesigned the department's primary touchpoints.
+- **Major project with Temple Street Children's Hospital:** research-led redesign of the sleep-deprived EEG experience for children and parents, to cut missed appointments.
 - **Spark Innovation Award 2021 (Mater-NCAD Design Week):** Awarded for group project "In a Flap about Consent", which tackled the issue of obtaining truly informed consent from free flap surgery patients.
 - **Other project work:** Understanding and communicating Dublin City Council's Beta Innovation Model; electromechanical prototype to discourage mobile idle browsing.
 
