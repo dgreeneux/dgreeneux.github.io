@@ -21,7 +21,7 @@ function Hero() {
         </p>
         <div className="hero-links">
           <a href="https://www.linkedin.com/in/david-m-greene/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          <a href="/DavidGreene_CV.pdf?v=20261109b" target="_blank" rel="noopener noreferrer">Download CV</a>
+          <a href="/DavidGreene_CV.pdf?v=20261201" target="_blank" rel="noopener noreferrer">Download CV</a>
           <a href="mailto:davidgreenedesign@gmail.com">Get in touch</a>
         </div>
       </div>
@@ -37,7 +37,7 @@ function Footer() {
         <div className="footer-links">
           <a href="mailto:davidgreenedesign@gmail.com">davidgreenedesign@gmail.com</a>
           <a href="https://www.linkedin.com/in/david-m-greene/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          <a href="/DavidGreene_CV.pdf?v=20261109b" target="_blank" rel="noopener noreferrer">CV</a>
+          <a href="/DavidGreene_CV.pdf?v=20261201" target="_blank" rel="noopener noreferrer">CV</a>
         </div>
       </div>
     </footer>

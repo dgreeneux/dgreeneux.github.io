@@ -9,7 +9,7 @@ export default function Header() {
         <nav className="header-nav">
           <a href="#projects">Work</a>
           <a href="https://www.linkedin.com/in/david-m-greene/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          <a href="/DavidGreene_CV.pdf?v=20261109b" target="_blank" rel="noopener noreferrer">CV</a>
+          <a href="/DavidGreene_CV.pdf?v=20261201" target="_blank" rel="noopener noreferrer">CV</a>
           <a href="#contact">Contact</a>
         </nav>
       </div>
